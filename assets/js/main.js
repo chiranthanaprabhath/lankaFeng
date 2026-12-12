@@ -1,4 +1,4 @@
-/* Fjelvik — one small vanilla script. No dependencies. */
+/* Wind Lanka — one small vanilla script. No dependencies. */
 (() => {
   "use strict";
 

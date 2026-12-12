@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>All tours — Fjelvik</title>
-<meta name="description" content="Filterable tour listings by trip type, length and budget — Fjelvik free travel HTML template." />
+<title>All tours — Wind Lanka</title>
+<meta name="description" content="Guided Sri Lanka tours from Wind Lanka: Sigiriya, Kandy, Ella, Yala, Mirissa and more. Filter by trip type, length and budget." />
 <meta name="theme-color" content="#101412" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23101412'/%3E%3Ccircle cx='16' cy='12' r='4' fill='%23D5E4E1'/%3E%3Cpath d='M5 24l7-8 4 4 3-3 8 7z' fill='%23fff'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/png" href="assets/img/favicon.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,13 +22,8 @@
 
 <header class="header" data-header="solid">
   <div class="container header__inner">
-    <a class="brand" href="index.html" aria-label="Fjelvik — home">
-      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
-        <circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="2" />
-        <circle cx="16" cy="11.5" r="3.2" fill="currentColor" />
-        <path d="M5.5 23.5 12.5 16l4 4 3-3 7 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
-      </svg>
-      <span class="brand__word">fjelvik</span>
+    <a class="brand" href="index.html" aria-label="Wind Lanka — home">
+      <img class="brand__logo" src="assets/img/logo-header.png" alt="Wind Lanka" width="189" height="120" />
     </a>
 
     <nav class="nav" id="site-nav" aria-label="Main">
@@ -52,23 +47,23 @@
 <section class="container phead" aria-labelledby="tours-title">
   <p class="label">9 guided tours · 2026 season</p>
   <h1 id="tours-title">Find the trip that fits</h1>
-  <p>Filter by the kind of days you want, cap the budget, and sort. Every tour is small-group, locally guided and fully supported.</p>
+  <p>Ancient cities, misty tea country, wildlife safaris and palm-fringed beaches. Filter by the kind of days you want, cap the budget, and sort. Every tour is small-group, led by Sri Lankan guides and fully supported.</p>
 </section>
 
 <section class="container section section--flush-top" aria-label="Tour listings">
   <div class="toolbar">
     <div class="chips" role="group" aria-label="Trip type">
       <button class="chip" type="button" data-kind-chip="all" aria-pressed="true">All</button>
-      <button class="chip" type="button" data-kind-chip="trek" aria-pressed="false">Trekking</button>
-      <button class="chip" type="button" data-kind-chip="island" aria-pressed="false">Islands</button>
-      <button class="chip" type="button" data-kind-chip="volcano" aria-pressed="false">Volcanoes</button>
+      <button class="chip" type="button" data-kind-chip="trek" aria-pressed="false">Hill Country</button>
+      <button class="chip" type="button" data-kind-chip="beach" aria-pressed="false">Beaches</button>
+      <button class="chip" type="button" data-kind-chip="wildlife" aria-pressed="false">Wildlife</button>
       <button class="chip" type="button" data-kind-chip="culture" aria-pressed="false">Culture</button>
     </div>
     <div class="toolbar__right">
       <label class="range">
         <span>Max price</span>
-        <input type="range" min="500" max="2700" step="50" value="2700" data-price-cap />
-        <output data-price-out>$2,700</output>
+        <input type="range" min="300" max="2200" step="50" value="2200" data-price-cap />
+        <output data-price-out>$2,200</output>
       </label>
       <label>
         <span class="sr-only">Sort tours</span>
@@ -85,173 +80,173 @@
   <p class="results-meta" aria-live="polite">Showing <span data-tour-count>9 tours</span></p>
 
   <div class="tgrid" data-tour-grid>
-        <article class="tcard" data-kind="trek" data-price="1890" data-days="7">
+        <article class="tcard" data-kind="culture" data-price="640" data-days="4">
           <div class="tcard__media">
-            <img src="https://images.pexels.com/photos/29298066/pexels-photo-29298066.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lago di Braies, Italy" width="800" height="600" fetchpriority="high" decoding="async" />
-            <span class="tcard__kind">Trekking</span>
+            <img src="https://images.pexels.com/photos/19808398/pexels-photo-19808398.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Sigiriya Rock Fortress rising above the jungle" width="800" height="600" fetchpriority="high" decoding="async" />
+            <span class="tcard__kind">Culture</span>
           </div>
           <div class="tcard__body">
-            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Lago di Braies, Italy</p>
-            <h3 class="tcard__name"><a href="tour.html">Dolomites Lakes & Ridges</a></h3>
-            <p class="tcard__facts">
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>7 days</span>
-              <span>Moderate</span>
-              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.9 <small>(212)</small></span>
-            </p>
-            <p class="tcard__foot">
-              <span class="tcard__price"><small>from</small> $1,890</span>
-              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-            </p>
-          </div>
-        </article>
-        <article class="tcard" data-kind="volcano" data-price="740" data-days="4">
-          <div class="tcard__media">
-            <img src="https://images.pexels.com/photos/12278092/pexels-photo-12278092.jpeg?auto=compress&cs=tinysrgb&w=800" alt="East Java, Indonesia" width="800" height="600" fetchpriority="high" decoding="async" />
-            <span class="tcard__kind">Volcanoes</span>
-          </div>
-          <div class="tcard__body">
-            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>East Java, Indonesia</p>
-            <h3 class="tcard__name"><a href="tour.html">Bromo Sunrise Expedition</a></h3>
+            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Sigiriya, Central Province</p>
+            <h3 class="tcard__name"><a href="tour.html">Cultural Triangle Explorer</a></h3>
             <p class="tcard__facts">
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 days</span>
               <span>Easy</span>
-              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.8 <small>(388)</small></span>
+              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.9 <small>(318)</small></span>
             </p>
             <p class="tcard__foot">
-              <span class="tcard__price"><small>from</small> $740</span>
+              <span class="tcard__price"><small>from</small> $640</span>
               <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
             </p>
           </div>
         </article>
-        <article class="tcard" data-kind="island" data-price="560" data-days="3">
+        <article class="tcard" data-kind="trek" data-price="780" data-days="5">
           <div class="tcard__media">
-            <img src="https://images.pexels.com/photos/6871874/pexels-photo-6871874.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Quảng Ninh, Vietnam" width="800" height="600" loading="lazy" decoding="async" />
-            <span class="tcard__kind">Islands</span>
+            <img src="https://images.pexels.com/photos/31572677/pexels-photo-31572677.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Nine Arches Bridge in the hills near Ella" width="800" height="600" fetchpriority="high" decoding="async" />
+            <span class="tcard__kind">Hill Country</span>
           </div>
           <div class="tcard__body">
-            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Quảng Ninh, Vietnam</p>
-            <h3 class="tcard__name"><a href="tour.html">Ha Long Bay by Junk Boat</a></h3>
+            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Ella, Uva Province</p>
+            <h3 class="tcard__name"><a href="tour.html">Ella Hill Country by Rail</a></h3>
+            <p class="tcard__facts">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 days</span>
+              <span>Moderate</span>
+              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.9 <small>(264)</small></span>
+            </p>
+            <p class="tcard__foot">
+              <span class="tcard__price"><small>from</small> $780</span>
+              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </p>
+          </div>
+        </article>
+        <article class="tcard" data-kind="beach" data-price="890" data-days="6">
+          <div class="tcard__media">
+            <img src="https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Coconut palms on a headland above the ocean at Mirissa" width="800" height="600" loading="lazy" decoding="async" />
+            <span class="tcard__kind">Beaches</span>
+          </div>
+          <div class="tcard__body">
+            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Mirissa, Southern Province</p>
+            <h3 class="tcard__name"><a href="tour.html">South Coast Beaches &amp; Whales</a></h3>
+            <p class="tcard__facts">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6 days</span>
+              <span>Easy</span>
+              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.8 <small>(401)</small></span>
+            </p>
+            <p class="tcard__foot">
+              <span class="tcard__price"><small>from</small> $890</span>
+              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </p>
+          </div>
+        </article>
+        <article class="tcard" data-kind="wildlife" data-price="520" data-days="3">
+          <div class="tcard__media">
+            <img src="https://images.pexels.com/photos/12749093/pexels-photo-12749093.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Wild elephant in dry forest, Sri Lanka" width="800" height="600" loading="lazy" decoding="async" />
+            <span class="tcard__kind">Wildlife</span>
+          </div>
+          <div class="tcard__body">
+            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Yala National Park</p>
+            <h3 class="tcard__name"><a href="tour.html">Yala Leopard Safari</a></h3>
             <p class="tcard__facts">
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 days</span>
               <span>Easy</span>
-              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.7 <small>(451)</small></span>
+              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.8 <small>(356)</small></span>
             </p>
             <p class="tcard__foot">
-              <span class="tcard__price"><small>from</small> $560</span>
+              <span class="tcard__price"><small>from</small> $520</span>
               <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
             </p>
           </div>
         </article>
-        <article class="tcard" data-kind="culture" data-price="2150" data-days="6">
+        <article class="tcard" data-kind="culture" data-price="450" data-days="3">
           <div class="tcard__media">
-            <img src="https://images.pexels.com/photos/31710067/pexels-photo-31710067.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Yamanashi, Japan" width="800" height="600" loading="lazy" decoding="async" />
+            <img src="https://images.pexels.com/photos/14041994/pexels-photo-14041994.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Temple of the Sacred Tooth Relic reflected in the water, Kandy" width="800" height="600" loading="lazy" decoding="async" />
             <span class="tcard__kind">Culture</span>
           </div>
           <div class="tcard__body">
-            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Yamanashi, Japan</p>
-            <h3 class="tcard__name"><a href="tour.html">Fuji Five Lakes Circuit</a></h3>
+            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Kandy, Central Province</p>
+            <h3 class="tcard__name"><a href="tour.html">Kandy &amp; the Temple of the Tooth</a></h3>
             <p class="tcard__facts">
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>6 days</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 days</span>
+              <span>Easy</span>
+              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.7 <small>(289)</small></span>
+            </p>
+            <p class="tcard__foot">
+              <span class="tcard__price"><small>from</small> $450</span>
+              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </p>
+          </div>
+        </article>
+        <article class="tcard" data-kind="trek" data-price="1190" data-days="7">
+          <div class="tcard__media">
+            <img src="https://images.pexels.com/photos/33345878/pexels-photo-33345878.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tea fields below a mountain peak near Ella" width="800" height="600" loading="lazy" decoding="async" />
+            <span class="tcard__kind">Hill Country</span>
+          </div>
+          <div class="tcard__body">
+            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Ella &amp; Nuwara Eliya</p>
+            <h3 class="tcard__name"><a href="tour.html">Tea Country Ridge Walks</a></h3>
+            <p class="tcard__facts">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>7 days</span>
+              <span>Challenging</span>
+              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.9 <small>(142)</small></span>
+            </p>
+            <p class="tcard__foot">
+              <span class="tcard__price"><small>from</small> $1,190</span>
+              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </p>
+          </div>
+        </article>
+        <article class="tcard" data-kind="wildlife" data-price="340" data-days="2">
+          <div class="tcard__media">
+            <img src="https://images.pexels.com/photos/7973780/pexels-photo-7973780.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Family of Sri Lankan elephants walking through dry forest" width="800" height="600" loading="lazy" decoding="async" />
+            <span class="tcard__kind">Wildlife</span>
+          </div>
+          <div class="tcard__body">
+            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Minneriya National Park</p>
+            <h3 class="tcard__name"><a href="tour.html">Minneriya Elephant Gathering</a></h3>
+            <p class="tcard__facts">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2 days</span>
+              <span>Easy</span>
+              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.8 <small>(217)</small></span>
+            </p>
+            <p class="tcard__foot">
+              <span class="tcard__price"><small>from</small> $340</span>
+              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </p>
+          </div>
+        </article>
+        <article class="tcard" data-kind="beach" data-price="610" data-days="4">
+          <div class="tcard__media">
+            <img src="https://images.pexels.com/photos/5088808/pexels-photo-5088808.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Dondra Head lighthouse among coconut palms" width="800" height="600" loading="lazy" decoding="async" />
+            <span class="tcard__kind">Beaches</span>
+          </div>
+          <div class="tcard__body">
+            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Galle to Dondra Head</p>
+            <h3 class="tcard__name"><a href="tour.html">Deep South Coastal Road</a></h3>
+            <p class="tcard__facts">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 days</span>
+              <span>Easy</span>
+              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.7 <small>(168)</small></span>
+            </p>
+            <p class="tcard__foot">
+              <span class="tcard__price"><small>from</small> $610</span>
+              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </p>
+          </div>
+        </article>
+        <article class="tcard" data-kind="culture" data-price="2150" data-days="12">
+          <div class="tcard__media">
+            <img src="https://images.pexels.com/photos/739409/pexels-photo-739409.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Kandy Lake and the city from above" width="800" height="600" loading="lazy" decoding="async" />
+            <span class="tcard__kind">Culture</span>
+          </div>
+          <div class="tcard__body">
+            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Colombo to Kandy, island-wide</p>
+            <h3 class="tcard__name"><a href="tour.html">Sri Lanka Grand Circuit</a></h3>
+            <p class="tcard__facts">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>12 days</span>
               <span>Moderate</span>
-              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.9 <small>(167)</small></span>
+              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>5.0 <small>(96)</small></span>
             </p>
             <p class="tcard__foot">
               <span class="tcard__price"><small>from</small> $2,150</span>
-              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-            </p>
-          </div>
-        </article>
-        <article class="tcard" data-kind="island" data-price="2680" data-days="8">
-          <div class="tcard__media">
-            <img src="https://images.pexels.com/photos/37805584/pexels-photo-37805584.jpeg?auto=compress&cs=tinysrgb&w=800" alt="West Papua, Indonesia" width="800" height="600" loading="lazy" decoding="async" />
-            <span class="tcard__kind">Islands</span>
-          </div>
-          <div class="tcard__body">
-            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>West Papua, Indonesia</p>
-            <h3 class="tcard__name"><a href="tour.html">Raja Ampat Island Hopping</a></h3>
-            <p class="tcard__facts">
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>8 days</span>
-              <span>Easy</span>
-              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>5.0 <small>(94)</small></span>
-            </p>
-            <p class="tcard__foot">
-              <span class="tcard__price"><small>from</small> $2,680</span>
-              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-            </p>
-          </div>
-        </article>
-        <article class="tcard" data-kind="trek" data-price="1240" data-days="5">
-          <div class="tcard__media">
-            <img src="https://images.pexels.com/photos/28991457/pexels-photo-28991457.jpeg?auto=compress&cs=tinysrgb&w=800" alt="São Miguel, Portugal" width="800" height="600" loading="lazy" decoding="async" />
-            <span class="tcard__kind">Trekking</span>
-          </div>
-          <div class="tcard__body">
-            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>São Miguel, Portugal</p>
-            <h3 class="tcard__name"><a href="tour.html">Azores Crater Trails</a></h3>
-            <p class="tcard__facts">
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 days</span>
-              <span>Moderate</span>
-              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.8 <small>(133)</small></span>
-            </p>
-            <p class="tcard__foot">
-              <span class="tcard__price"><small>from</small> $1,240</span>
-              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-            </p>
-          </div>
-        </article>
-        <article class="tcard" data-kind="trek" data-price="1960" data-days="5">
-          <div class="tcard__media">
-            <img src="https://images.pexels.com/photos/2559941/pexels-photo-2559941.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Kauai, Hawaii" width="800" height="600" loading="lazy" decoding="async" />
-            <span class="tcard__kind">Trekking</span>
-          </div>
-          <div class="tcard__body">
-            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Kauai, Hawaii</p>
-            <h3 class="tcard__name"><a href="tour.html">Kalalau Coast Trek</a></h3>
-            <p class="tcard__facts">
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5 days</span>
-              <span>Challenging</span>
-              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.9 <small>(76)</small></span>
-            </p>
-            <p class="tcard__foot">
-              <span class="tcard__price"><small>from</small> $1,960</span>
-              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-            </p>
-          </div>
-        </article>
-        <article class="tcard" data-kind="culture" data-price="690" data-days="3">
-          <div class="tcard__media">
-            <img src="https://images.pexels.com/photos/19228322/pexels-photo-19228322.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Göreme, Türkiye" width="800" height="600" loading="lazy" decoding="async" />
-            <span class="tcard__kind">Culture</span>
-          </div>
-          <div class="tcard__body">
-            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Göreme, Türkiye</p>
-            <h3 class="tcard__name"><a href="tour.html">Cappadocia Balloon Dawn</a></h3>
-            <p class="tcard__facts">
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 days</span>
-              <span>Easy</span>
-              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.8 <small>(502)</small></span>
-            </p>
-            <p class="tcard__foot">
-              <span class="tcard__price"><small>from</small> $690</span>
-              <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-            </p>
-          </div>
-        </article>
-        <article class="tcard" data-kind="trek" data-price="2420" data-days="9">
-          <div class="tcard__media">
-            <img src="https://images.pexels.com/photos/28842699/pexels-photo-28842699.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Western Norway" width="800" height="600" loading="lazy" decoding="async" />
-            <span class="tcard__kind">Trekking</span>
-          </div>
-          <div class="tcard__body">
-            <p class="tcard__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Western Norway</p>
-            <h3 class="tcard__name"><a href="tour.html">Fjord Hut-to-Hut</a></h3>
-            <p class="tcard__facts">
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>9 days</span>
-              <span>Challenging</span>
-              <span class="tcard__rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/></svg>4.9 <small>(58)</small></span>
-            </p>
-            <p class="tcard__foot">
-              <span class="tcard__price"><small>from</small> $2,420</span>
               <span class="tcard__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
             </p>
           </div>
@@ -270,73 +265,73 @@
     <div class="shead shead--split">
       <div>
         <p class="label">By destination</p>
-        <h2 id="where-title">Or start with a place</h2>
+        <h2 id="where-title">Or start with a place in Sri Lanka</h2>
       </div>
     </div>
     <div class="dest-strip">
         <a class="dtile " href="tours.html">
-          <img src="https://images.pexels.com/photos/29298066/pexels-photo-29298066.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Lago di Braies, Italy" width="1100" height="733" loading="lazy" decoding="async" />
+          <img src="https://images.pexels.com/photos/19808398/pexels-photo-19808398.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Sigiriya Rock Fortress" width="1100" height="733" loading="lazy" decoding="async" />
           <span class="dtile__meta">
-            <span class="dtile__name">Lago di Braies</span>
-            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Italy</span>
-          </span>
-          <span class="dtile__count">6 tours</span>
-        </a>
-        <a class="dtile " href="tours.html">
-          <img src="https://images.pexels.com/photos/12278092/pexels-photo-12278092.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Mount Bromo, Indonesia" width="1100" height="733" loading="lazy" decoding="async" />
-          <span class="dtile__meta">
-            <span class="dtile__name">Mount Bromo</span>
-            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Indonesia</span>
-          </span>
-          <span class="dtile__count">4 tours</span>
-        </a>
-        <a class="dtile " href="tours.html">
-          <img src="https://images.pexels.com/photos/6871874/pexels-photo-6871874.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Ha Long Bay, Vietnam" width="1100" height="733" loading="lazy" decoding="async" />
-          <span class="dtile__meta">
-            <span class="dtile__name">Ha Long Bay</span>
-            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Vietnam</span>
-          </span>
-          <span class="dtile__count">5 tours</span>
-        </a>
-        <a class="dtile " href="tours.html">
-          <img src="https://images.pexels.com/photos/31710067/pexels-photo-31710067.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Mount Fuji, Japan" width="1100" height="733" loading="lazy" decoding="async" />
-          <span class="dtile__meta">
-            <span class="dtile__name">Mount Fuji</span>
-            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Japan</span>
-          </span>
-          <span class="dtile__count">7 tours</span>
-        </a>
-        <a class="dtile " href="tours.html">
-          <img src="https://images.pexels.com/photos/37805584/pexels-photo-37805584.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Raja Ampat, Indonesia" width="1100" height="733" loading="lazy" decoding="async" />
-          <span class="dtile__meta">
-            <span class="dtile__name">Raja Ampat</span>
-            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Indonesia</span>
+            <span class="dtile__name">Sigiriya</span>
+            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Central Province</span>
           </span>
           <span class="dtile__count">3 tours</span>
         </a>
         <a class="dtile " href="tours.html">
-          <img src="https://images.pexels.com/photos/28991457/pexels-photo-28991457.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Sete Cidades, Azores, Portugal" width="1100" height="733" loading="lazy" decoding="async" />
+          <img src="https://images.pexels.com/photos/31572677/pexels-photo-31572677.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Nine Arches Bridge, Ella" width="1100" height="733" loading="lazy" decoding="async" />
           <span class="dtile__meta">
-            <span class="dtile__name">Sete Cidades</span>
-            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Azores, Portugal</span>
+            <span class="dtile__name">Ella</span>
+            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Uva Province</span>
           </span>
           <span class="dtile__count">4 tours</span>
         </a>
         <a class="dtile " href="tours.html">
-          <img src="https://images.pexels.com/photos/2559941/pexels-photo-2559941.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Kalalau Valley, Kauai, Hawaii" width="1100" height="733" loading="lazy" decoding="async" />
+          <img src="https://images.pexels.com/photos/1078982/pexels-photo-1078982.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Aerial view of the coast at Mirissa" width="1100" height="733" loading="lazy" decoding="async" />
           <span class="dtile__meta">
-            <span class="dtile__name">Kalalau Valley</span>
-            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Kauai, Hawaii</span>
+            <span class="dtile__name">Mirissa</span>
+            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Southern Province</span>
+          </span>
+          <span class="dtile__count">3 tours</span>
+        </a>
+        <a class="dtile " href="tours.html">
+          <img src="https://images.pexels.com/photos/14041994/pexels-photo-14041994.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Temple of the Tooth, Kandy" width="1100" height="733" loading="lazy" decoding="async" />
+          <span class="dtile__meta">
+            <span class="dtile__name">Kandy</span>
+            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Central Province</span>
+          </span>
+          <span class="dtile__count">5 tours</span>
+        </a>
+        <a class="dtile " href="tours.html">
+          <img src="https://images.pexels.com/photos/12749093/pexels-photo-12749093.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Wild elephant in dry forest" width="1100" height="733" loading="lazy" decoding="async" />
+          <span class="dtile__meta">
+            <span class="dtile__name">Yala</span>
+            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Southern Province</span>
           </span>
           <span class="dtile__count">2 tours</span>
         </a>
         <a class="dtile " href="tours.html">
-          <img src="https://images.pexels.com/photos/19228322/pexels-photo-19228322.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Göreme, Cappadocia, Türkiye" width="1100" height="733" loading="lazy" decoding="async" />
+          <img src="https://images.pexels.com/photos/23506598/pexels-photo-23506598.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Tea pickers on a plantation in Nuwara Eliya" width="1100" height="733" loading="lazy" decoding="async" />
           <span class="dtile__meta">
-            <span class="dtile__name">Göreme</span>
-            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Cappadocia, Türkiye</span>
+            <span class="dtile__name">Nuwara Eliya</span>
+            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Central Province</span>
           </span>
-          <span class="dtile__count">5 tours</span>
+          <span class="dtile__count">3 tours</span>
+        </a>
+        <a class="dtile " href="tours.html">
+          <img src="https://images.pexels.com/photos/20377483/pexels-photo-20377483.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Street in Galle under string lights" width="1100" height="733" loading="lazy" decoding="async" />
+          <span class="dtile__meta">
+            <span class="dtile__name">Galle</span>
+            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Southern Province</span>
+          </span>
+          <span class="dtile__count">4 tours</span>
+        </a>
+        <a class="dtile " href="tours.html">
+          <img src="https://images.pexels.com/photos/7973780/pexels-photo-7973780.jpeg?auto=compress&cs=tinysrgb&w=1100" alt="Sri Lankan elephants in dry forest" width="1100" height="733" loading="lazy" decoding="async" />
+          <span class="dtile__meta">
+            <span class="dtile__name">Minneriya</span>
+            <span class="dtile__place"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>North Central Province</span>
+          </span>
+          <span class="dtile__count">2 tours</span>
         </a>
     </div>
   </div>
@@ -362,8 +357,8 @@
           <p class="label footer__h">Explore</p>
           <ul>
             <li><a href="tours.html">All tours</a></li>
-            <li><a href="tours.html">Trekking</a></li>
-            <li><a href="tours.html">Island hopping</a></li>
+            <li><a href="tours.html">Hill country</a></li>
+            <li><a href="tours.html">Beaches &amp; wildlife</a></li>
             <li><a href="tour.html">Tour detail</a></li>
           </ul>
         </div>
@@ -379,18 +374,18 @@
         <div>
           <p class="label footer__h">Visit</p>
           <address>
-            14 Harbour Lane<br />Bergen 5003, Norway<br />
-            <a href="tel:+4755000000">+47 55 00 00 00</a><br />
+            25 Galle Road<br />Colombo 03, Sri Lanka<br />
+            <a href="tel:+94112000000">+94 11 200 0000</a><br />
             <a href="mailto:hello@example.com">hello@example.com</a>
           </address>
         </div>
       </div>
     </div>
 
-    <p class="footer__word" aria-hidden="true">fjelvik</p>
+    <p class="footer__word" aria-hidden="true">wind lanka</p>
 
     <div class="footer__bottom">
-      <p>&copy; <span data-year>2026</span> Fjelvik Travel. Free template by <a href="https://html.design/">html.design</a>.</p>
+      <p>&copy; <span data-year>2026</span> Wind Lanka Travels. Free template by <a href="https://html.design/">html.design</a>.</p>
       <p>Photography via <a href="https://www.pexels.com/">Pexels</a></p>
     </div>
   </div>
