@@ -123,7 +123,10 @@
       if (capOut) capOut.textContent = `$${max.toLocaleString("en-US")}`;
       let shown = 0;
       cards.forEach((c) => {
-        const ok = (kind === "all" || c.dataset.kind === kind) && Number(c.dataset.price) <= max;
+        // a card can carry several kinds ("wildlife hill"); cards without a price are never capped out
+        const kinds = (c.dataset.kind || "").split(/\s+/);
+        const price = c.dataset.price ? Number(c.dataset.price) : 0;
+        const ok = (kind === "all" || kinds.includes(kind)) && price <= max;
         c.hidden = !ok;
         if (ok) shown += 1;
       });
@@ -133,7 +136,8 @@
         "price-asc": (a, b) => a.dataset.price - b.dataset.price,
         "price-desc": (a, b) => b.dataset.price - a.dataset.price,
         days: (a, b) => a.dataset.days - b.dataset.days,
-      }[key];
+        "days-desc": (a, b) => b.dataset.days - a.dataset.days,
+      }[key] || ((a, b) => a.dataset.order - b.dataset.order);
       cards.slice().sort(by).forEach((c) => grid.appendChild(c));
       if (count) count.textContent = `${shown} ${shown === 1 ? "tour" : "tours"}`;
       if (empty) empty.hidden = shown > 0;

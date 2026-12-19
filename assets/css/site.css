@@ -90,6 +90,14 @@
     transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease), visibility 0s 0s;
   }
   .menu-open { overflow: hidden; }
+  /* backdrop-filter on the scrolled header would trap the fixed menu inside the header box */
+  .menu-open .header {
+    -webkit-backdrop-filter: none; backdrop-filter: none;
+    background: var(--fog); color: var(--pine); box-shadow: none;
+  }
+  .menu-open .header::before { opacity: 0; }
+  .menu-open .nav { height: 100vh; height: 100dvh; overflow-y: auto; }
+  .menu-open .burger { position: relative; z-index: calc(var(--z-menu) + 1); }
   .menu-open .brand { position: relative; z-index: calc(var(--z-menu) + 1); color: var(--pine); }
   .nav a { font-family: var(--font-display); font-size: clamp(2rem, 8vw, 3rem); letter-spacing: -.03em; line-height: 1.25; }
   .nav a::after { display: none; }

@@ -149,6 +149,8 @@
   grid-template-columns: repeat(12, minmax(0, 1fr));
   grid-auto-rows: clamp(220px, 20vw, 290px);
 }
+/* tiles fill their grid cell; the generic .dtile min-height would spill into the next row */
+.bento > .dtile { min-height: 0; }
 .bento > :nth-child(1) { grid-column: span 5; }
 .bento > :nth-child(2) { grid-column: span 7; }
 .bento > :nth-child(3) { grid-column: span 12; }
@@ -414,3 +416,6 @@
 .pcard__days strong { display: block; color: var(--pine); font-weight: 500; line-height: 1.35; }
 .pcard__days li p { color: var(--pine-mute); margin-top: .2rem; }
 .pcard__poster { display: inline-block; margin-top: 1rem; font-size: var(--text-sm); font-weight: 500; color: var(--pine); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Tour filter chip counts (tours.html) */
+.chip__n { margin-left: .35rem; font-family: var(--font-mono); font-size: var(--text-xs); opacity: .6; }
