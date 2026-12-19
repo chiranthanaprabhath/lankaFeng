@@ -1,10 +1,23 @@
-/* Wind Lanka — one small vanilla script. No dependencies. */
+/* Lanka Wind — one small vanilla script. No dependencies. */
 (() => {
   "use strict";
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // UI strings: Chinese on pages served with <html lang="zh-...">, English otherwise
+  const ZH = (document.documentElement.lang || "").toLowerCase().startsWith("zh");
+  const T = ZH ? {
+    open: "打开菜单", close: "关闭菜单",
+    people: (n) => `${n} 人`, tours: (n) => `${n} 条线路`,
+    demo: () => "感谢您的咨询！在线预订即将开通，请通过“联系我们”告诉我们您的行程需求。",
+    invalid: "请检查标红的信息。", thanks: "感谢订阅！我们会尽快与您联系。",
+  } : {
+    open: "Open menu", close: "Close menu",
+    people: (n) => `${n} ${n === 1 ? "person" : "people"}`, tours: (n) => `${n} ${n === 1 ? "tour" : "tours"}`,
+    demo: (what) => `${what} search is a demo — wire this form to your booking engine.`,
+    invalid: "Please check the highlighted fields.", thanks: "Thanks — this form is a demo. Connect it to your own handler.",
+  };
 
   /* Toast ---------------------------------------------------------------- */
   const toastEl = $(".toast");
@@ -31,7 +44,7 @@
   if (burger && nav) {
     const setOpen = (open) => {
       burger.setAttribute("aria-expanded", String(open));
-      burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      burger.setAttribute("aria-label", open ? T.close : T.open);
       document.body.classList.toggle("menu-open", open);
     };
     burger.addEventListener("click", () => setOpen(burger.getAttribute("aria-expanded") !== "true"));
@@ -94,14 +107,14 @@
         const current = Number(out.dataset.count) || min;
         const next = Math.min(max, Math.max(min, current + Number(btn.dataset.step)));
         out.dataset.count = String(next);
-        out.textContent = `${next} ${next === 1 ? "person" : "people"}`;
+        out.textContent = T.people(next);
       }));
     });
 
     panel.addEventListener("submit", (e) => {
       e.preventDefault();
       const active = tabs.find((t) => t.getAttribute("aria-selected") === "true");
-      toast(`${active ? active.textContent.trim() : "Trip"} search is a demo — wire this form to your booking engine.`);
+      toast(T.demo(active ? active.textContent.trim() : "Trip"));
     });
   });
 
@@ -139,7 +152,7 @@
         "days-desc": (a, b) => b.dataset.days - a.dataset.days,
       }[key] || ((a, b) => a.dataset.order - b.dataset.order);
       cards.slice().sort(by).forEach((c) => grid.appendChild(c));
-      if (count) count.textContent = `${shown} ${shown === 1 ? "tour" : "tours"}`;
+      if (count) count.textContent = T.tours(shown);
       if (empty) empty.hidden = shown > 0;
     };
 
@@ -190,11 +203,11 @@
           f.setAttribute("aria-invalid", "true");
         });
         invalid[0].focus();
-        if (note) note.textContent = "Please check the highlighted fields.";
+        if (note) note.textContent = T.invalid;
         return;
       }
       $$("[aria-invalid]", form).forEach((f) => f.removeAttribute("aria-invalid"));
-      if (note) note.textContent = "Thanks — this form is a demo. Connect it to your own handler.";
+      if (note) note.textContent = T.thanks;
       form.reset();
     });
   });
