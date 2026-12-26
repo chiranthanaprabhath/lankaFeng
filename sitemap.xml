@@ -15,6 +15,32 @@
     <lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
   </url>
   <url><loc>https://lankafeng.com/tours.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://lankafeng.com/about.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
-  <url><loc>https://lankafeng.com/contact.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
+  <url>
+    <loc>https://lankafeng.com/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/about.html" />
+    <lastmod>2026-12-26</lastmod><priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/about.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/about.html" />
+    <lastmod>2026-12-26</lastmod><priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/contact.html" />
+    <lastmod>2026-12-26</lastmod><priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/contact.html" />
+    <lastmod>2026-12-26</lastmod><priority>0.5</priority>
+  </url>
 </urlset>
