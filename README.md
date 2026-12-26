@@ -30,7 +30,7 @@ Six pages, three stylesheets, one vanilla script. No framework, no build step, n
 
 - Change the palette in the first block of `tokens.css`; every component reads from those tokens.
 - Tour cards carry `data-kind`, `data-price` and `data-days`; the filters and sort on `tours.html` read those attributes, so adding a tour means adding one card.
-- Booking, enquiry and newsletter forms validate and then show a demo message — connect them to your booking engine or form handler.
+- Enquiry, booking and newsletter forms are emailed through [FormSubmit](https://formsubmit.co/) to the address in each form's `action`. The home page booking panel passes its choices to `contact.html`.
 - Images hot-link from Pexels. Replace them with your own before launch.
 
 ## Accessibility

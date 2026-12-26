@@ -234,10 +234,10 @@
 .subscribe input::placeholder { color: rgba(255, 255, 255, .5); }
 .subscribe input:focus { outline: none; border-color: var(--glacier); }
 .subscribe .form-note { flex-basis: 100%; min-height: 1.4em; font-size: var(--text-sm); color: var(--glacier); }
-.footer__cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.footer__cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) max-content; gap: 2rem; }
 .footer__h { color: rgba(255, 255, 255, .5); margin-bottom: 1rem; }
 .footer__cols li + li { margin-top: .55rem; }
-.footer address { font-style: normal; line-height: 1.9; }
+.footer address { font-style: normal; line-height: 1.9; overflow-wrap: anywhere; }
 .footer__word {
   margin: .05em 0 0; padding-bottom: .12em; text-align: center;
   font-family: var(--font-display); font-weight: 600; line-height: 1.05;

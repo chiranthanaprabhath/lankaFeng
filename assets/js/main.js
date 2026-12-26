@@ -10,13 +10,13 @@
   const T = ZH ? {
     open: "打开菜单", close: "关闭菜单",
     people: (n) => `${n} 人`, tours: (n) => `${n} 条线路`,
-    demo: () => "感谢您的咨询！在线预订即将开通，请通过“联系我们”告诉我们您的行程需求。",
-    invalid: "请检查标红的信息。", thanks: "感谢订阅！我们会尽快与您联系。",
+    invalid: "请检查标红的信息。", thanks: "谢谢！信息已发送，我们会尽快与您联系。",
+    sending: "正在发送…", failed: "发送失败，请直接发邮件至 ",
   } : {
     open: "Open menu", close: "Close menu",
     people: (n) => `${n} ${n === 1 ? "person" : "people"}`, tours: (n) => `${n} ${n === 1 ? "tour" : "tours"}`,
-    demo: (what) => `${what} search is a demo — wire this form to your booking engine.`,
-    invalid: "Please check the highlighted fields.", thanks: "Thanks — this form is a demo. Connect it to your own handler.",
+    invalid: "Please check the highlighted fields.", thanks: "Thank you — your message has been sent. We'll be in touch soon.",
+    sending: "Sending…", failed: "Sorry, that didn't send. Please email us at ",
   };
 
   /* Toast ---------------------------------------------------------------- */
@@ -114,7 +114,15 @@
     panel.addEventListener("submit", (e) => {
       e.preventDefault();
       const active = tabs.find((t) => t.getAttribute("aria-selected") === "true");
-      toast(T.demo(active ? active.textContent.trim() : "Trip"));
+      const lines = active ? [active.textContent.trim()] : [];
+      $$(".field", $(".booking__panel:not([hidden])", panel)).forEach((field) => {
+        const label = $(".field__label", field);
+        const control = $("input, select, output", field);
+        if (label && control && control.value) lines.push(`${label.textContent.trim()}: ${control.value}`);
+      });
+      // Carry the choices to the contact form, where the visitor adds a name and email.
+      try { sessionStorage.setItem("trip-request", lines.join("\n")); } catch { /* storage blocked: form just starts empty */ }
+      window.location.href = panel.dataset.booking || "contact.html";
     });
   });
 
@@ -190,13 +198,27 @@
     }));
   }
 
-  /* Demo forms: validate, then say it's a demo --------------------------- */
-  $$("[data-demo-form]").forEach((form) => {
+  /* Contact form: pick up the trip chosen in the home page booking panel --- */
+  const message = $("#c-msg");
+  if (message) {
+    try {
+      const trip = sessionStorage.getItem("trip-request");
+      if (trip && !message.value) message.value = trip + "\n\n";
+      sessionStorage.removeItem("trip-request");
+    } catch { /* storage blocked */ }
+  }
+
+  /* Email forms: validate, then send through FormSubmit --------------------
+     The inbox is the address in each form's action="https://formsubmit.co/…". */
+  $$("[data-mail-form]").forEach((form) => {
     const note = $(".form-note", form);
-    form.addEventListener("submit", (e) => {
+    const button = $('[type="submit"]', form);
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
+      if (button.disabled) return;
       const invalid = $$("input, select, textarea", form).filter((f) => !f.checkValidity());
       $$(".is-invalid", form).forEach((f) => f.classList.remove("is-invalid"));
+      $$("[aria-invalid]", form).forEach((f) => f.removeAttribute("aria-invalid"));
       if (invalid.length) {
         invalid.forEach((f) => {
           f.classList.add("is-invalid");
@@ -206,9 +228,39 @@
         if (note) note.textContent = T.invalid;
         return;
       }
-      $$("[aria-invalid]", form).forEach((f) => f.removeAttribute("aria-invalid"));
-      if (note) note.textContent = T.thanks;
-      form.reset();
+
+      const data = Object.fromEntries(new FormData(form));
+      data.page = document.title;
+      data._subject = `${form.dataset.mailForm} — Lanka Wind website`;
+      data._template = "table";
+      const action = form.getAttribute("action");
+      const abort = new AbortController();
+      const timer = setTimeout(() => abort.abort(), 20000);
+      button.disabled = true;
+      if (note) note.textContent = T.sending;
+      try {
+        const res = await fetch(action.replace("formsubmit.co/", "formsubmit.co/ajax/"), {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(data),
+          signal: abort.signal,
+        });
+        const reply = await res.json();
+        if (!res.ok || String(reply.success) !== "true") throw new Error(reply.message || res.status);
+        if (note) note.textContent = T.thanks;
+        form.reset();
+      } catch (err) {
+        console.error("Form not sent:", err);
+        // Keep what they typed and offer a direct email instead.
+        const link = document.createElement("a");
+        link.textContent = action.split("/").pop();
+        link.href = `mailto:${link.textContent}?subject=${encodeURIComponent(form.dataset.mailForm)}&body=${encodeURIComponent(data.message || "")}`;
+        link.style.textDecoration = "underline";
+        if (note) note.replaceChildren(T.failed, link);
+      } finally {
+        clearTimeout(timer);
+        button.disabled = false;
+      }
     });
   });
 
