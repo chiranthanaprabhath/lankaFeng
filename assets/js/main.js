@@ -122,7 +122,7 @@
       });
       // Carry the choices to the contact form, where the visitor adds a name and email.
       try { sessionStorage.setItem("trip-request", lines.join("\n")); } catch { /* storage blocked: form just starts empty */ }
-      window.location.href = panel.dataset.booking || "contact.html";
+      window.location.href = panel.dataset.booking || "/contact";
     });
   });
 

@@ -437,3 +437,20 @@ html[lang^="zh"] h1, html[lang^="zh"] h2 { text-wrap: balance; }
 /* "ch" is the width of a Latin "0", so ch-based caps squeeze CJK lines; use em (one CJK character) instead */
 html[lang^="zh"] .hero__title { max-width: 8em; }
 html[lang^="zh"] .hero__sub { max-width: 26em; }
+
+/* Chinese tour / destination / guide pages (built by tools/build_zh.py) */
+.pcard .tcard__name a::after { content: none; } /* card holds its own controls: link the name only */
+.dcard__name a:hover, .pcard .tcard__name a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.dayplan { display: grid; gap: 1.5rem; }
+.dayplan li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; padding-top: 1.5rem; border-top: 1px solid var(--fog-deep); }
+.dayplan h3 { font-size: var(--text-lg); line-height: 1.35; }
+.dayplan p { margin-top: .4rem; color: var(--pine-soft); }
+.dayplan .label { padding-top: .35rem; }
+.prose a, .dayplan a { color: var(--pine); text-decoration: underline; text-underline-offset: 3px; }
+.prose ul { display: grid; gap: .6rem; padding-left: 1.2rem; list-style: disc; font-size: var(--text-md); }
+.prose h3 { font-size: var(--text-lg); margin-top: .5rem; }
+.photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-md); }
+.poster { width: 100%; height: auto; max-width: 520px; border-radius: var(--r-md); }
+html[lang^="zh"] .prose h2 { max-width: none; text-wrap: wrap; }
+html[lang^="zh"] .nb { display: inline-block; } /* keep a place name on one line */

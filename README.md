@@ -7,10 +7,13 @@ Six pages, three stylesheets, one vanilla script. No framework, no build step, n
 
 - `index.html` — photo hero with a working booking panel (Tour / Flight / Hotels tabs, dates, guest stepper), headline with inline photo pills, photo + stat ledger, destination bento, three promises, featured tours, traveller quote over a photograph, closing call to action
 - `tours.html` — filterable tour grid (trip type chips, max-price slider, sort), live result count, empty state, destinations strip
-- `tour.html` — tour detail: photo hero with key facts, gallery with thumbnails, inclusions, day-by-day accordion, sticky booking card, related tours
+- `tour.html` — unused template demo (kept out of search with `noindex`): tour detail: photo hero with key facts, gallery with thumbnails, inclusions, day-by-day accordion, sticky booking card, related tours
 - `about.html` — story, figures bento, three working rules, guides
 - `contact.html` — enquiry form with validation, office card, FAQ accordion
 - `404.html`
+- `zh/` — Chinese site. `zh/tours/`, `zh/destinations/`, `zh/travel-guide.html` and `sitemap.xml` are generated: edit the cards in `zh/index.html` (or the text in `tools/build_zh.py`), then run `python3 tools/build_zh.py`
+
+Page links and canonicals have no `.html`, because the live host redirects `/about.html` to `/about`. Preview with a server that supports clean URLs, e.g. `npx serve`.
 
 ## Files
 

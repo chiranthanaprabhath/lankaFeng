@@ -1,46 +1,185 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://lankafeng.com/about</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/about" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/about" />
+  </url>
+  <url>
+    <loc>https://lankafeng.com/contact</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/contact" />
+  </url>
+  <url>
     <loc>https://lankafeng.com/</loc>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lankafeng.com/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/" />
-    <lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/tours</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/tours" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/tours/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lankafeng.com/zh/tours/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/tours" />
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/about</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lankafeng.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/about" />
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/contact</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lankafeng.com/zh/contact" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/contact" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/contact" />
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/ambalangoda</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/anuradhapura</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/dambulla</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/galle</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/horton-plains</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/kandy</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/kosgoda</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/madu-river</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/minneriya</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/negombo</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/nuwara-eliya</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/pinnawala</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/polonnaruwa</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/sigiriya</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/stilt-fishing</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/destinations/yala</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://lankafeng.com/zh/</loc>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lankafeng.com/zh/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/" />
-    <lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-  </url>
-  <url><loc>https://lankafeng.com/tours.html</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url>
-    <loc>https://lankafeng.com/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/about.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/about.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/about.html" />
-    <lastmod>2026-12-26</lastmod><priority>0.5</priority>
   </url>
   <url>
-    <loc>https://lankafeng.com/zh/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/about.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/about.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/about.html" />
-    <lastmod>2026-12-26</lastmod><priority>0.5</priority>
+    <loc>https://lankafeng.com/zh/tours/a-ceylon-odyssey</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://lankafeng.com/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/contact.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/contact.html" />
-    <lastmod>2026-12-26</lastmod><priority>0.5</priority>
+    <loc>https://lankafeng.com/zh/tours/ceylon-explorer</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
-    <loc>https://lankafeng.com/zh/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/contact.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/contact.html" />
-    <lastmod>2026-12-26</lastmod><priority>0.5</priority>
+    <loc>https://lankafeng.com/zh/tours/ceylon-signature</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/cloud-forest-southern-coast</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/crown-and-ocean</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/essential-ceylon</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/glamour-of-sri-lanka</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/heritage-and-horizon</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://lankafeng.com/zh/tours/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lankafeng.com/zh/tours/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lankafeng.com/tours" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lankafeng.com/tours" />
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/kingdoms-clouds-and-coast</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/shining-sri-lanka</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/sri-lanka-grand</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/tours/wonderful-ceylon</loc>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://lankafeng.com/zh/travel-guide</loc>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
